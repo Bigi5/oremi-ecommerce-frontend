@@ -17,7 +17,7 @@ export default function Home() {
   const [loading, setLoading] = useState(true);
 
   // Lien WhatsApp pour rejoindre le groupe (à personnaliser)
-  const whatsappGroupLink = "https://wa.me/1234567890?text=Bonjour%2C%20je%20souhaite%20rejoindre%20le%20groupe%20%3A)";
+  const whatsappGroupLink = "https://wa.me/43617769?text=Bonjour%2C%20je%20souhaite%20rejoindre%20le%20groupe%20%3A)";
   
   // Lien WhatsApp pour le bouton flottant (à personnaliser)
   const whatsappChatLink = "https://wa.me/43617769?text=Bonjour%2C%20j%27ai%20une%20question%20%C3%A0%20propos%20de%20vos%20produits.";
@@ -60,7 +60,7 @@ export default function Home() {
         </div>
 
         {/* Ajustement du padding pour compenser le décalage */}
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-40 md:pt-52 lg:pt-56 pb-24"> /* Ajout de padding top */
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-40 md:pt-52 lg:pt-56 pb-24">
           <div className="max-w-xl">
             <div className="inline-flex items-center px-3 py-1 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 mb-6">
               <span className="text-sm text-white font-medium">100% Local & Bio</span>
